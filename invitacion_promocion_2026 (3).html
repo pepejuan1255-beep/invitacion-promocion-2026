@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Invitación a la cena de promoción 2026 de José Luis Parada Ortiz.">
+  <title>Cena de Promoción 2026 | José Luis Parada Ortiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #090909;
+      --panel: #11100e;
+      --gold: #d6b56d;
+      --gold-light: #f4dfaa;
+      --muted: #b9b2a4;
+      --white: #f8f5ee;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--white);
+      background:
+        radial-gradient(ellipse at 50% 18%, rgba(180,139,65,.13), transparent 42%),
+        radial-gradient(ellipse at 50% 100%, rgba(180,139,65,.08), transparent 45%),
+        var(--black);
+      font-family: 'Montserrat', Arial, sans-serif;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      opacity: .13;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+    }
+    .sparkles { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 0; }
+    .sparkle {
+      position: absolute; width: 3px; height: 3px; border-radius: 50%;
+      background: var(--gold-light); box-shadow: 0 0 10px 2px rgba(214,181,109,.5);
+      animation: twinkle 3.8s ease-in-out infinite;
+    }
+    @keyframes twinkle { 0%,100% { opacity: .12; transform: scale(.7); } 50% { opacity: .9; transform: scale(1.5); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes glow { 0%,100% { text-shadow: 0 0 12px rgba(214,181,109,.12); } 50% { text-shadow: 0 0 28px rgba(214,181,109,.42); } }
+    .page { position: relative; z-index: 1; width: min(100% - 30px, 900px); margin: 0 auto; padding: 34px 0 45px; }
+    .frame {
+      position: relative; text-align: center; padding: clamp(34px, 7vw, 76px) clamp(18px, 6vw, 68px);
+      border: 1px solid rgba(214,181,109,.55);
+      outline: 1px solid rgba(214,181,109,.14); outline-offset: 8px;
+      background: linear-gradient(145deg, rgba(255,255,255,.035), rgba(255,255,255,.008) 40%, rgba(214,181,109,.025));
+      box-shadow: 0 25px 90px rgba(0,0,0,.48), inset 0 0 70px rgba(214,181,109,.025);
+      animation: rise 1.2s ease both;
+    }
+    .frame::before, .frame::after {
+      content: "✦"; position: absolute; color: var(--gold); font-size: 20px;
+      background: var(--black); padding: 0 9px;
+    }
+    .frame::before { top: -12px; left: 50%; transform: translateX(-50%); }
+    .frame::after { bottom: -12px; left: 50%; transform: translateX(-50%); }
+    .eyebrow { color: var(--gold); font-size: .68rem; letter-spacing: .34em; text-transform: uppercase; font-weight: 500; }
+    .ornament { display: flex; align-items: center; justify-content: center; gap: 13px; margin: 22px auto; color: var(--gold); }
+    .ornament::before, .ornament::after { content: ""; width: 62px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+    .ornament::after { transform: rotate(180deg); }
+    h1, h2, .name, .date-number { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; }
+    h1 { margin: 12px 0 0; color: var(--gold-light); font-size: clamp(2.65rem, 8vw, 5.4rem); line-height: .98; letter-spacing: .015em; animation: glow 5s ease-in-out infinite; }
+    .name { margin: 24px 0 8px; font-size: clamp(1.45rem, 4.3vw, 2.15rem); letter-spacing: .08em; color: var(--white); }
+    .intro { max-width: 590px; margin: 22px auto 0; color: #d4cec1; font-size: .91rem; line-height: 1.95; font-weight: 300; }
+    .event-details { display: flex; justify-content: center; align-items: stretch; gap: 0; margin: 36px auto 0; max-width: 550px; }
+    .detail { flex: 1; padding: 8px 18px; }
+    .detail + .detail { border-left: 1px solid rgba(214,181,109,.35); }
+    .detail-label { display: block; color: var(--gold); font-size: .62rem; letter-spacing: .24em; text-transform: uppercase; margin-bottom: 9px; }
+    .detail-value { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.35rem, 4vw, 1.8rem); color: var(--white); }
+    .timezone { color: #8f887b; font-size: .65rem; letter-spacing: .08em; margin-top: 7px; }
+    .countdown-wrap { margin: 42px auto 0; }
+    .countdown-title { color: var(--gold); font-size: .66rem; letter-spacing: .28em; text-transform: uppercase; margin-bottom: 17px; }
+    .countdown { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; max-width: 510px; margin: auto; }
+    .time-box { padding: 15px 6px 12px; border: 1px solid rgba(214,181,109,.28); background: rgba(0,0,0,.25); }
+    .time-number { display: block; font-family: 'Cormorant Garamond', Georgia, serif; color: var(--gold-light); font-size: clamp(1.8rem, 6vw, 2.65rem); line-height: 1; font-variant-numeric: tabular-nums; }
+    .time-label { display: block; color: #a9a092; font-size: .56rem; letter-spacing: .16em; text-transform: uppercase; margin-top: 8px; }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 38px auto 0; }
+    .btn {
+      min-height: 49px; display: inline-flex; align-items: center; justify-content: center;
+      padding: 0 23px; text-decoration: none; text-transform: uppercase; letter-spacing: .12em;
+      font: 600 .66rem 'Montserrat', sans-serif; transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+      border: 1px solid var(--gold); cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 8px 26px rgba(214,181,109,.18); }
+    .btn-primary { color: #17120a; background: linear-gradient(135deg, #f0d99e, #b99046); border-color: #e7cd8c; }
+    .btn-secondary { color: var(--gold-light); background: rgba(0,0,0,.2); }
+    .btn-secondary:hover { background: rgba(214,181,109,.1); }
+    .footer { color: #777064; font-size: .62rem; letter-spacing: .2em; text-transform: uppercase; text-align: center; margin-top: 34px; }
+    .footer span { color: var(--gold); }
+    .finished { color: var(--gold-light); font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.5rem; }
+    @media (max-width: 480px) {
+      .page { width: min(100% - 24px, 900px); padding: 23px 0 32px; }
+      .frame { padding: 43px 17px; outline-offset: 5px; }
+      .eyebrow { letter-spacing: .22em; font-size: .58rem; }
+      .intro { font-size: .82rem; line-height: 1.8; }
+      .detail { padding: 8px 9px; }
+      .detail-label { letter-spacing: .15em; font-size: .55rem; }
+      .countdown { gap: 6px; }
+      .time-box { padding: 13px 3px 10px; }
+      .time-label { font-size: .48rem; letter-spacing: .1em; }
+      .actions { flex-direction: column; }
+      .btn { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true" id="sparkles"></div>
+  <main class="page">
+    <section class="frame" aria-labelledby="main-title">
+      <div class="eyebrow">Una noche para celebrar</div>
+      <div class="ornament" aria-hidden="true">✧</div>
+      <h1 id="main-title">Cena de<br>Promoción 2026</h1>
+      <p class="name">José Luis Parada Ortiz</p>
+      <p class="intro">José Luis Parada Ortiz se complace en invitarte a una cena para celebrar su promoción 2026. Será una alegría compartir contigo este momento tan especial.</p>
+
+      <div class="event-details">
+        <div class="detail">
+          <span class="detail-label">Fecha</span>
+          <span class="detail-value">19 de diciembre</span>
+          <div class="timezone">SÁBADO · 2026</div>
+        </div>
+        <div class="detail">
+          <span class="detail-label">Hora</span>
+          <span class="detail-value">8:30 p. m.</span>
+          <div class="timezone">HORA DE BOLIVIA (UTC−4)</div>
+        </div>
+      </div>
+
+      <div class="countdown-wrap">
+        <div class="countdown-title">La cuenta regresiva ha comenzado</div>
+        <div class="countdown" id="countdown" aria-live="off">
+          <div class="time-box"><span class="time-number" id="days">00</span><span class="time-label">Días</span></div>
+          <div class="time-box"><span class="time-number" id="hours">00</span><span class="time-label">Horas</span></div>
+          <div class="time-box"><span class="time-number" id="minutes">00</span><span class="time-label">Minutos</span></div>
+          <div class="time-box"><span class="time-number" id="seconds">00</span><span class="time-label">Segundos</span></div>
+        </div>
+      </div>
+
+      <nav class="actions" aria-label="Acciones de la invitación">
+        <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdR-vsdueHnbwMvqe1F4mrwEof0xhD7cH1BERBUmCIoVc9i_Q/viewform?usp=header" target="_blank" rel="noopener noreferrer">Confirmar asistencia</a>
+        <a class="btn btn-secondary" href="https://maps.app.goo.gl/i35Q6396RCzDj6mD8" target="_blank" rel="noopener noreferrer">Ver ubicación en Maps</a>
+        <a class="btn btn-secondary" href="https://wa.me/59160815039" target="_blank" rel="noopener noreferrer">Consultas por WhatsApp</a>
+      </nav>
+    </section>
+    <footer class="footer">Con cariño · <span>José Luis Parada Ortiz</span> · Promoción 2026</footer>
+  </main>
+
+  <script>
+    // 19/12/2026 a las 20:30 en Bolivia (UTC-4) = 20/12/2026 a las 00:30 UTC.
+    const eventTime = Date.UTC(2026, 11, 20, 0, 30, 0);
+
+    function updateCountdown() {
+      const remaining = eventTime - Date.now();
+      const countdown = document.getElementById('countdown');
+      if (remaining <= 0) {
+        countdown.innerHTML = '<div class="finished" style="grid-column:1/-1">¡Llegó el gran día!</div>';
+        const heading = document.querySelector('.countdown-title');
+        heading.textContent = 'Hoy celebramos';
+        return;
+      }
+      const days = Math.floor(remaining / 86400000);
+      const hours = Math.floor((remaining % 86400000) / 3600000);
+      const minutes = Math.floor((remaining % 3600000) / 60000);
+      const seconds = Math.floor((remaining % 60000) / 1000);
+      document.getElementById('days').textContent = String(days).padStart(2, '0');
+      document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Destellos decorativos generados al cargar la página.
+    const sparkleLayer = document.getElementById('sparkles');
+    for (let i = 0; i < 34; i++) {
+      const dot = document.createElement('i');
+      dot.className = 'sparkle';
+      dot.style.left = (Math.random() * 100) + '%';
+      dot.style.top = (Math.random() * 100) + '%';
+      dot.style.animationDelay = (Math.random() * 4) + 's';
+      dot.style.animationDuration = (2.5 + Math.random() * 3) + 's';
+      sparkleLayer.appendChild(dot);
+    }
+  </script>
+</body>
+</html>
